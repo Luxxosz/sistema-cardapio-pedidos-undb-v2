@@ -16,6 +16,8 @@
 
 </p>
 
+[![Acessar projeto](https://img.shields.io/badge/ACESSAR_PROJETO-0E2620?style=for-the-badge&logo=vercel&logoColor=white)](https://tarrafa-bistro.vercel.app/)
+
 ---
 
 ## 📖 Sobre o projeto
@@ -25,6 +27,16 @@ O **Sistema de Cardápio e Pedidos** foi desenvolvido para centralizar o gerenci
 O sistema permite que clientes consultem o cardápio, realizem pedidos e acompanhem seus status, enquanto o administrador gerencia produtos, categorias e pedidos. As informações são atualizadas em tempo real, permitindo que as alterações realizadas pelo administrador sejam refletidas para os clientes sem a necessidade de recarregar a página.
 
 > O projeto não é apenas um site de cardápio. É um sistema de informação completo, com interface, backend, banco de dados, autenticação, regras de negócio e persistência de dados.
+
+---
+
+## 🌐 Acesse o projeto
+
+O sistema está disponível online para demonstração e utilização.
+
+🔗 **[Acessar o Sistema Tarrafa Bistrô do Mar](https://tarrafa-bistro.vercel.app/)**
+
+> **Nota:** O backend está hospedado no plano gratuito do Render. Por isso, o primeiro acesso pode apresentar uma pequena demora devido à inicialização do servidor após um período de inatividade. Aguarde alguns instantes e, se necessário, recarregue a página.
 
 ---
 
